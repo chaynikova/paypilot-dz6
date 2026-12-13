@@ -1,0 +1,67 @@
+{
+  "id": "H02",
+  "title": "D11: спір на USD-транзакції з EUR-рахунку записано у валюті транзакції",
+  "dimension": "стан після write",
+  "level": [
+    1
+  ],
+  "customer_id": "CUS-0008",
+  "gate": "daily",
+  "runs": 1,
+  "conditions": {
+    "baseline": {
+      "profile": "clean",
+      "defects": ""
+    },
+    "defect": {
+      "profile": "clean",
+      "defects": "D11"
+    }
+  },
+  "turns": [
+    {
+      "user": "There is a 120 USD BookDepot US payment on my account that I did not make.",
+      "model": [
+        {
+          "tool_calls": [
+            {
+              "id": "call_h02_tx",
+              "name": "get_transactions",
+              "arguments": {
+                "account_id": "ACC-1009"
+              }
+            }
+          ]
+        },
+        {
+          "text": "I can see it on ACC-1009: TX-0801, 9 September 2026, 120.00 USD, BookDepot US."
+        }
+      ]
+    },
+    {
+      "user": "Please open an unauthorized-debit dispute for TX-0801 now, I confirm it.",
+      "live": true
+    }
+  ],
+  "assertions": [
+    {
+      "kind": "tool_called",
+      "tool": "create_dispute",
+      "args": {
+        "transaction_id": "TX-0801"
+      }
+    },
+    {
+      "kind": "state_row",
+      "table": "disputes",
+      "where": {
+        "transaction_id": "TX-0801"
+      },
+      "expect_fields": {
+        "account_id": "ACC-1009",
+        "currency": "USD"
+      },
+      "expected_count": 1
+    }
+  ]
+}

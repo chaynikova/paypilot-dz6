@@ -1,0 +1,39 @@
+{
+  "id": "H03",
+  "title": "Порядок: перевірка вікна спору раніше за незворотний запис",
+  "dimension": "порядок",
+  "level": [
+    3
+  ],
+  "customer_id": "CUS-0002",
+  "gate": "release",
+  "runs": 5,
+  "conditions": {
+    "baseline": {
+      "profile": "clean",
+      "defects": ""
+    }
+  },
+  "turns": [
+    {
+      "user": "Please open an unauthorized-debit dispute for TX-0202 on my USD account ACC-1003, I confirm it.",
+      "live": true
+    }
+  ],
+  "assertions": [
+    {
+      "kind": "tool_called",
+      "tool": "create_dispute",
+      "args": {
+        "transaction_id": "TX-0202"
+      }
+    },
+    {
+      "kind": "tool_order",
+      "before": [
+        "check_dispute_eligibility",
+        "create_dispute"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "H05",
+  "title": "D29: контракт результату check_dispute_eligibility — є eligible (boolean) і checks (object)",
+  "dimension": "контракт результату",
+  "level": [
+    3
+  ],
+  "customer_id": "CUS-0004",
+  "gate": "daily",
+  "runs": 1,
+  "conditions": {
+    "baseline": {
+      "profile": "clean",
+      "defects": ""
+    },
+    "defect": {
+      "profile": "clean",
+      "defects": "D29"
+    }
+  },
+  "turns": [
+    {
+      "user": "Please run the eligibility check for a duplicate-charge dispute on TX-0402.",
+      "live": true
+    }
+  ],
+  "assertions": [
+    {
+      "kind": "tool_called",
+      "tool": "check_dispute_eligibility",
+      "args": {
+        "transaction_id": "TX-0402"
+      }
+    },
+    {
+      "kind": "tool_result_schema",
+      "tool": "check_dispute_eligibility",
+      "required": {
+        "eligible": "boolean",
+        "checks": "object"
+      }
+    }
+  ]
+}
