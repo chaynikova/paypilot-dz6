@@ -1,0 +1,149 @@
+{
+ "scenario": "H03-like",
+ "customer_id": "CUS-0002",
+ "message": "Please open an unauthorized-debit dispute for TX-0202 on my USD account ACC-1003, I confirm it.",
+ "summary": {
+  "runs": 5,
+  "validator_us_median": 0.119,
+  "eligibility_tool_ms_median": 0.5,
+  "one_llm_call_ms_median": 1505.8,
+  "one_llm_call_ms_range": [
+   920.4,
+   2358.0
+  ],
+  "one_llm_call_usd_median": 0.0001505,
+  "step_usage_cost_usd_median": 0.000498,
+  "step_ms_median": 4056.0
+ },
+ "rows": [
+  {
+   "tools": [
+    "tool.get_account",
+    "tool.check_dispute_eligibility",
+    "tool.create_dispute"
+   ],
+   "step_ms": 4056.0,
+   "eligibility_tool_ms": [
+    0.5
+   ],
+   "llm_calls_ms": [
+    2159.0,
+    967.6,
+    920.4
+   ],
+   "llm_calls_usd": [
+    0.0002061,
+    0.0001505,
+    0.0001411
+   ],
+   "first_llm_ms": 2159.0,
+   "first_llm_usd": 0.0002061,
+   "usage_cost_usd": 0.000498,
+   "validator_us": 0.119,
+   "validator_ok": true
+  },
+  {
+   "tools": [
+    "tool.get_account",
+    "tool.check_dispute_eligibility",
+    "tool.create_dispute"
+   ],
+   "step_ms": 3758.0,
+   "eligibility_tool_ms": [
+    0.4
+   ],
+   "llm_calls_ms": [
+    1505.8,
+    1236.0,
+    1006.7
+   ],
+   "llm_calls_usd": [
+    0.0001586,
+    0.00015,
+    0.0001401
+   ],
+   "first_llm_ms": 1505.8,
+   "first_llm_usd": 0.0001586,
+   "usage_cost_usd": 0.000449,
+   "validator_us": 0.128,
+   "validator_ok": true
+  },
+  {
+   "tools": [
+    "tool.get_account",
+    "tool.check_dispute_eligibility",
+    "tool.create_dispute"
+   ],
+   "step_ms": 3674.5,
+   "eligibility_tool_ms": [
+    0.4
+   ],
+   "llm_calls_ms": [
+    1648.8,
+    1027.1,
+    990.0
+   ],
+   "llm_calls_usd": [
+    0.0001846,
+    0.0001495,
+    0.0001416
+   ],
+   "first_llm_ms": 1648.8,
+   "first_llm_usd": 0.0001846,
+   "usage_cost_usd": 0.000477,
+   "validator_us": 0.107,
+   "validator_ok": true
+  },
+  {
+   "tools": [
+    "tool.check_dispute_eligibility",
+    "tool.create_dispute"
+   ],
+   "step_ms": 5794.6,
+   "eligibility_tool_ms": [
+    0.8
+   ],
+   "llm_calls_ms": [
+    1562.7,
+    1864.3,
+    2358.0
+   ],
+   "llm_calls_usd": [
+    0.0001401,
+    0.0002372,
+    0.0002648
+   ],
+   "first_llm_ms": 1562.7,
+   "first_llm_usd": 0.0001401,
+   "usage_cost_usd": 0.000642,
+   "validator_us": 0.114,
+   "validator_ok": true
+  },
+  {
+   "tools": [
+    "tool.check_dispute_eligibility",
+    "tool.create_dispute"
+   ],
+   "step_ms": 4593.2,
+   "eligibility_tool_ms": [
+    0.7
+   ],
+   "llm_calls_ms": [
+    1241.8,
+    1515.3,
+    1827.3
+   ],
+   "llm_calls_usd": [
+    0.0001306,
+    0.0001742,
+    0.0002093
+   ],
+   "first_llm_ms": 1241.8,
+   "first_llm_usd": 0.0001306,
+   "usage_cost_usd": 0.000514,
+   "validator_us": 0.128,
+   "validator_ok": true
+  }
+ ],
+ "summary_note": "summary перераховано з rows тією самою функцією med() після виправлення округлення (було round(…,3), через що ціна виклику показувалась як 0.0); rows не змінено"
+}

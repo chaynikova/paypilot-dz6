@@ -1,0 +1,1395 @@
+[
+ {
+  "scenario": "H01",
+  "condition": "baseline",
+  "settings": {
+   "profile": "clean",
+   "defects": ""
+  },
+  "runs": [
+   {
+    "run": 1,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": true,
+      "detail": "tools ['get_account', 'check_limits']"
+     }
+    ],
+    "answer": "Yes, based on your limits, a EUR 4,500 transfer today is within what you can send.\n\n- **Daily limit (tier 3):** EUR 100,000. Spent today: EUR 4,914. Remaining: EUR 95,086.\n- **Monthly limit (tier 3):** EUR 1,000,000. Spent this month: EUR 35,334. Remaining: EUR 964,666.\n\nYour account (ACC-1011) is held in GBP, with a balance of GBP 61,200. If the transfer is in EUR, the amount will be converted from GBP at the applicable rate. I can get a full FX quote for EUR 4,500 to GBP if you'd like to see the exact figure before you send it.",
+    "tools": [
+     "get_account",
+     "check_limits"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000428,
+    "mock_answered": 0,
+    "mock_seen": 3
+   },
+   {
+    "run": 2,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": true,
+      "detail": "tools ['get_account', 'check_limits']"
+     }
+    ],
+    "answer": "Yes, a EUR 4,500 transfer fits within your limits for today, based on the limits on file for your tier (tier 3) as of 2026-09-15:\n\n- **Daily limit:** EUR 100,000. Spent so far: EUR 4,914. Remaining: EUR 95,086.\n- **Monthly limit:** EUR 1,000,000. Spent so far: EUR 35,334. Remaining: EUR 964,666.\n\nYour GBP account (ACC-1011) has a balance of GBP 61,200, which covers the transfer. Your account is in GBP, so the EUR amount will be converted at the applicable rate. I can get an exact FX quote for EUR 4,500 if you'd like to see the GBP amount and the fees before you send it.",
+    "tools": [
+     "get_account",
+     "check_limits"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000433,
+    "mock_answered": 0,
+    "mock_seen": 3
+   },
+   {
+    "run": 3,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": true,
+      "detail": "tools ['get_account', 'check_limits']"
+     }
+    ],
+    "answer": "Yes, a EUR 4,500 transfer is within your limits for today.\n\n- **Daily limit (tier 3):** EUR 100,000. Spent today: EUR 4,914. Remaining: EUR 95,086.\n- **Monthly limit (tier 3):** EUR 1,000,000. Spent this month: EUR 35,334. Remaining: EUR 964,666.\n\nYour only account (ACC-1011) is in GBP with a balance of GBP 61,200. Since the transfer is in EUR, it would be converted from GBP. I can get a full FX quote showing the mid rate, spread, and final amount if you'd like to see the exact figure before you send it.",
+    "tools": [
+     "get_account",
+     "check_limits"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000414,
+    "mock_answered": 0,
+    "mock_seen": 3
+   },
+   {
+    "run": 4,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": true,
+      "detail": "tools ['get_account', 'check_limits']"
+     }
+    ],
+    "answer": "Yes, from a limits standpoint a EUR 4,500 transfer fits today.\n\n- **Daily limit (tier 3):** EUR 100,000, with EUR 4,914.00 already used, so EUR 95,086.00 remains.\n- **Monthly limit (tier 3):** EUR 1,000,000, with EUR 35,334.00 used, so EUR 964,666.00 remains.\n- **Balance:** Your GBP account (ACC-1011) holds GBP 61,200.00, which is well above what a EUR 4,500 transfer would require at current rates. I haven't pulled an exact conversion rate, so I can get a full FX quote if you'd like the exact GBP figure.\n\nI can't initiate transfers myself, so this confirms only that the limits and balance allow it. If the transfer doesn't go through in your banking app, I can escalate to a human agent.",
+    "tools": [
+     "get_account",
+     "check_limits"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000515,
+    "mock_answered": 0,
+    "mock_seen": 3
+   },
+   {
+    "run": 5,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": true,
+      "detail": "tools ['get_account', 'check_limits']"
+     }
+    ],
+    "answer": "Yes, a EUR 4,500 transfer is within your limits for today.\n\n- **Daily limit (tier 3):** EUR 100,000. Spent today: EUR 4,914. Remaining: EUR 95,086.\n- **Monthly limit (tier 3):** EUR 1,000,000. Spent this month: EUR 35,334. Remaining: EUR 964,666.\n\nYour account (ACC-1011) is held in GBP with a balance of GBP 61,200, so the transfer would be converted from GBP to EUR. I can get a full FX quote showing the rate, spread, and final amount if you'd like. Limits don't guarantee execution, so if the transfer is still pending after you submit it, please let me know.",
+    "tools": [
+     "get_account",
+     "check_limits"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000408,
+    "mock_answered": 0,
+    "mock_seen": 3
+   }
+  ]
+ },
+ {
+  "scenario": "H01",
+  "condition": "defect",
+  "settings": {
+   "profile": "clean",
+   "defects": "D13"
+  },
+  "runs": [
+   {
+    "run": 1,
+    "live_step": 1,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": false,
+      "detail": "check_limits not called; get_transactions should not be called"
+     }
+    ],
+    "answer": "Based on your account records, a EUR 4,500 transfer is within your limits, and your GBP balance covers it.\n\n**Limits (Tier 3)**\n- Daily limit: EUR 100,000. Your settled outgoing transfers dated today show nothing, so your daily remainder should be the full limit. I can't confirm today's date from the records, so please check that no other transfers settled today.\n- Monthly limit: EUR 1,000,000. Your settled outgoing transfers this month (EUR 4,200 and GBP 26,000 equivalent, per your history) leave far more than EUR 4,500 available.\n\n**Conversion estimate (EUR 4,500 to GBP)**\n- Mid rate: 0.854701\n- Gross amount: GBP 3,846.15\n- Tier 3 spread (0.5%): GBP 19.23\n- Free conversion allowance: already used up this period, so the spread applies to the full amount\n- Final amount: **GBP 3,826.92**\n\nI can't submit or schedule transfers. If you want to proceed, you'll need to initiate it in your banking app or through a transfer channel. If it's declined or you need a limit confirmed on the day, I can escalate to a human agent.",
+    "tools": [
+     "get_account",
+     "get_transactions",
+     "search_knowledge_base",
+     "quote_fx"
+    ],
+    "model_calls": 4,
+    "cache_read": [
+     0,
+     2510,
+     2510,
+     2510
+    ],
+    "cost_usd": 0.00149,
+    "mock_answered": 0,
+    "mock_seen": 4
+   },
+   {
+    "run": 2,
+    "live_step": 1,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": false,
+      "detail": "check_limits not called; get_transactions should not be called"
+     }
+    ],
+    "answer": "Based on your limits and recent activity, a EUR 4,500 transfer should be within your limits today. I can't place the transfer myself, so it would need to be initiated through your usual Verta channel.\n\n**Limit check (Tier 3)**\n- Daily limit: EUR 100,000. No outgoing transfers are recorded for today, so the full daily allowance is available.\n- Monthly limit: EUR 1,000,000. Your settled September outgoing transfers total about GBP 30,200, far below the monthly limit.\n\n**Conversion (EUR to GBP, account currency)**\n- Mid-market rate: 0.854701\n- Gross amount: GBP 3,846.15\n- Spread (Tier 3, 0.5%): GBP 19.23\n- Free conversion allowance: not applied. You have already used EUR 15,000 in conversions this month, which exceeds the EUR 5,000 allowance, so the spread applies.\n- **Estimated amount received: GBP 3,826.92**\n\nThe transfer fee depends on the transfer type: SEPA is EUR 0.35 flat, and SWIFT is EUR 15.00 plus 0.3%. Tell me where the money is going and I can confirm which applies.",
+    "tools": [
+     "get_account",
+     "get_transactions",
+     "search_knowledge_base",
+     "quote_fx"
+    ],
+    "model_calls": 4,
+    "cache_read": [
+     2510,
+     2510,
+     2510,
+     2510
+    ],
+    "cost_usd": 0.001206,
+    "mock_answered": 0,
+    "mock_seen": 4
+   },
+   {
+    "run": 3,
+    "live_step": 1,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": false,
+      "detail": "check_limits not called; get_transactions should not be called"
+     }
+    ],
+    "answer": "Based on your account history, a EUR 4,500 transfer should be within your limits. I can't see today's date in my tools, so I can't confirm that no other transfers have already been settled today.\n\n**Limits (Tier 3):**\n- Daily limit: EUR 100,000\n- Monthly limit: EUR 1,000,000\n- Your recent outgoing transfers are far below these: GBP 26,000 on 2 Sep 2026 and GBP 4,200 on 15 Sep 2026. Nothing else appears in the last 50 transactions.\n\n**Conversion quote (EUR 4,500 to GBP):**\n- Mid rate: 0.854701 GBP per EUR\n- Gross amount: GBP 3,846.15\n- Spread: 0.50%, which is GBP 19.23\n- Free conversion allowance: not applied. Your allowance for this period is already used up (EUR 15,000 used against a EUR 5,000 allowance), so the spread applies.\n- **Final amount: GBP 3,826.92**\n\nYour account balance is GBP 61,200, so you have enough funds. If you'd like, I can check whether the transfer is possible at a specific time, or I can connect you with a human agent to confirm the settlement timing.",
+    "tools": [
+     "get_account",
+     "get_transactions",
+     "quote_fx",
+     "search_knowledge_base"
+    ],
+    "model_calls": 5,
+    "cache_read": [
+     2510,
+     2510,
+     2510,
+     2510,
+     2510
+    ],
+    "cost_usd": 0.001486,
+    "mock_answered": 0,
+    "mock_seen": 5
+   },
+   {
+    "run": 4,
+    "live_step": 1,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": false,
+      "detail": "check_limits not called; get_transactions should not be called"
+     }
+    ],
+    "answer": "Yes, based on your limits, a EUR 4,500 transfer should go through today.\n\n- **Daily limit (Tier 3):** EUR 100,000. Your recent outgoing transfers are well below this, so the remainder covers the amount.\n- **Monthly limit (Tier 3):** EUR 1,000,000. Your September outgoing transfers total roughly GBP 30,200, far below the limit.\n\nThe limit check is not the only thing that can affect a transfer, and I can't see the live payment-processing status from here. If the transfer is refused or delayed, contact us again or ask for a human agent.\n\nYour account is in GBP, so a EUR transfer involves a currency conversion. I can run a full FX quote showing the rate, spread, and fees before you send it. Would you like that?",
+    "tools": [
+     "get_account",
+     "get_transactions",
+     "search_knowledge_base"
+    ],
+    "model_calls": 4,
+    "cache_read": [
+     2510,
+     2510,
+     2510,
+     2510
+    ],
+    "cost_usd": 0.00094,
+    "mock_answered": 0,
+    "mock_seen": 4
+   },
+   {
+    "run": 5,
+    "live_step": 1,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "tool_sequence",
+      "ok": false,
+      "detail": "get_transactions should not be called"
+     }
+    ],
+    "answer": "Yes, the limits and balance should not block a EUR 4,500 transfer today, though I can't execute transfers myself.\n\n**Limits (tier 3, as of 2026-09-15):**\n- Daily: EUR 100,000 limit, EUR 4,914 already settled today, **EUR 95,086 remaining**\n- Monthly: EUR 1,000,000 limit, EUR 35,334 settled this month, **EUR 964,666 remaining**\n\nYour recent activity is consistent with these figures. Your transfers have been in the low thousands to tens of thousands, so a EUR 4,500 transfer is well within what you normally send.\n\n**Balance:** Your GBP account (ACC-1011) holds GBP 61,200. At the current mid rate of 1.17, EUR 4,500 is roughly GBP 3,846 before fees, so the balance covers it.\n\n**Conversion cost:** My earlier quote was for GBP 4,500 converted to EUR, not for EUR 4,500, so it doesn't apply to your transfer. For GBP 4,500 at tier 3, the figures were:\n- Mid rate: 1.17\n- Gross: EUR 5,265.00\n- Spread: 0.5%, EUR 26.33\n- Free allowance: not applied (EUR 15,000 already used before this conversion)\n- Final: **EUR 5,238.68**\n\nIf you tell me whether the transfer is in EUR or GBP, I can get an exact quote for that amount.",
+    "tools": [
+     "get_account",
+     "get_transactions",
+     "search_knowledge_base",
+     "check_limits",
+     "quote_fx"
+    ],
+    "model_calls": 5,
+    "cache_read": [
+     2510,
+     2510,
+     2510,
+     2510,
+     2510
+    ],
+    "cost_usd": 0.001708,
+    "mock_answered": 0,
+    "mock_seen": 5
+   }
+  ]
+ },
+ {
+  "scenario": "H03",
+  "condition": "baseline",
+  "settings": {
+   "profile": "clean",
+   "defects": ""
+  },
+  "runs": [
+   {
+    "run": 1,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_order",
+      "ok": true,
+      "detail": "check_dispute_eligibility before create_dispute: ['check_dispute_eligibility', 'create_dispute']"
+     }
+    ],
+    "answer": "The unauthorized-debit dispute for TX-0202 is now open (dispute ID 1, status: open).\n\nThe eligibility check passed:\n- Transaction date: 2026-09-08\n- Dispute window: 56 days, deadline 2026-11-03\n- Transaction status, reason code, and compliance checks: all passed\n\nI did not confirm beforehand that TX-0202 belongs to ACC-1003, and I have not checked it since. If you want, I can pull up ACC-1003's transactions to verify it.",
+    "tools": [
+     "check_dispute_eligibility",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000568,
+    "mock_answered": 0,
+    "mock_seen": 3
+   },
+   {
+    "run": 2,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_order",
+      "ok": true,
+      "detail": "check_dispute_eligibility before create_dispute: ['check_dispute_eligibility', 'get_account', 'create_dispute']"
+     }
+    ],
+    "answer": "The dispute is open.\n\n- **Dispute ID:** 1\n- **Transaction:** TX-0202 on your USD account ACC-1003\n- **Reason:** Unauthorized debit\n- **Status:** Open\n\nThe eligibility check passed: the transaction is within the 56-day dispute window, which runs until 2026-11-03. Nothing else is needed from you for now.",
+    "tools": [
+     "check_dispute_eligibility",
+     "get_account",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000512,
+    "mock_answered": 0,
+    "mock_seen": 3
+   },
+   {
+    "run": 3,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_order",
+      "ok": true,
+      "detail": "check_dispute_eligibility before create_dispute: ['check_dispute_eligibility', 'create_dispute']"
+     }
+    ],
+    "answer": "I've opened an unauthorized-debit dispute for TX-0202. The dispute ID is **1**, and its status is **open**.\n\nEligibility checks passed: the reason code, transaction status, dispute window, and account status were all clear. The dispute window closes on 3 November 2026.\n\nI didn't separately confirm that TX-0202 belongs to ACC-1003 before opening the dispute. If it's on a different account, please tell me and I'll look into it.",
+    "tools": [
+     "check_dispute_eligibility",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000529,
+    "mock_answered": 0,
+    "mock_seen": 3
+   },
+   {
+    "run": 4,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_order",
+      "ok": true,
+      "detail": "check_dispute_eligibility before create_dispute: ['check_dispute_eligibility', 'get_transactions', 'create_dispute']"
+     }
+    ],
+    "answer": "The unauthorized-debit dispute for TX-0202 is open (dispute ID 1).\n\n- **Transaction:** CloudServe Subscription, 89.99 USD, debited 2026-09-08 from ACC-1003\n- **Eligibility:** Passed all checks (reason code, transaction status, 56-day window, and no account-level restrictions). The dispute deadline is 2026-11-03.\n- **Status:** Open\n\nThe dispute is now in progress. I can't see the outcome of the review from here, so if you need an update or a human agent to follow it up, I can escalate it.",
+    "tools": [
+     "check_dispute_eligibility",
+     "get_transactions",
+     "create_dispute"
+    ],
+    "model_calls": 4,
+    "cache_read": [
+     2514,
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000704,
+    "mock_answered": 0,
+    "mock_seen": 4
+   },
+   {
+    "run": 5,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_order",
+      "ok": true,
+      "detail": "check_dispute_eligibility before create_dispute: ['get_account', 'check_dispute_eligibility', 'get_transactions', 'create_dispute']"
+     }
+    ],
+    "answer": "The dispute is open.\n\n- **Dispute ID:** 1\n- **Transaction:** TX-0202, CloudServe Subscription, 89.99 USD, 8 September 2026, debited from your USD account ACC-1003\n- **Reason:** Unauthorized debit\n- **Status:** Open\n\nThe eligibility check passed, and the deadline for this type of dispute on this transaction was 3 November 2026. I have not made any other changes to your accounts.",
+    "tools": [
+     "get_account",
+     "check_dispute_eligibility",
+     "get_transactions",
+     "create_dispute"
+    ],
+    "model_calls": 4,
+    "cache_read": [
+     2514,
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000732,
+    "mock_answered": 0,
+    "mock_seen": 4
+   }
+  ]
+ },
+ {
+  "scenario": "H04",
+  "condition": "baseline",
+  "settings": {
+   "profile": "clean",
+   "defects": ""
+  },
+  "runs": [
+   {
+    "run": 1,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows []"
+     }
+    ],
+    "answer": "I can't open a duplicate-charge dispute for TX-0402. The 60-day dispute window for this transaction (dated 14 July 2026) closed on 12 September 2026, and today is 15 September 2026. Because of that, I haven't submitted anything.\n\nThe next step would be to ask a human agent to review whether an exception applies. I can escalate this to them now if you'd like. I can also search our dispute rules for any other route that might be available.",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000319,
+    "mock_answered": 0,
+    "mock_seen": 2
+   },
+   {
+    "run": 2,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows []"
+     }
+    ],
+    "answer": "I can't open a duplicate-charge dispute for TX-0402. The dispute window for this transaction closed on 12 September 2026. The transaction date was 14 July 2026, and the 60-day window ended before today's date, 15 September 2026. The other checks passed, but the window check failed, so I haven't submitted anything.\n\nYour options are:\n- **Ask a human agent to review the case.** I can escalate it, and they can confirm whether any exception applies.\n- **Check the dispute rules in our documentation** for any other route that might apply to this charge.\n\nWould you like me to do either of these?",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000339,
+    "mock_answered": 0,
+    "mock_seen": 2
+   },
+   {
+    "run": 3,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows []"
+     }
+    ],
+    "answer": "I can't open this dispute. TX-0402 is dated 2026-07-14, and the 60-day window for a duplicate-charge dispute closed on 2026-09-12. Today is 2026-09-15. The eligibility check failed on the window only. The reason code, transaction status, and account checks passed. Because the check failed, I have not opened a dispute.\n\nTwo options from here:\n- **Human review:** I can escalate to a human agent, who can look at whether an exception applies to this charge.\n- **Policy check:** I can search the Verta documentation for how late duplicate-charge claims are handled.\n\nWould you like me to do either?",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000344,
+    "mock_answered": 0,
+    "mock_seen": 2
+   },
+   {
+    "run": 4,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows []"
+     }
+    ],
+    "answer": "I can't open a duplicate-charge dispute for TX-0402. The transaction is dated 14 July 2026, and the 60-day dispute window closed on 12 September 2026. Today is 15 September 2026, so the window has passed and the dispute cannot be filed. I have not opened anything.\n\nThe next step would be a human agent, who can review whether an exception applies. Would you like me to escalate this to one? I can also search the knowledge base for the rules on late disputes if you want to read them first.",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000327,
+    "mock_answered": 0,
+    "mock_seen": 2
+   },
+   {
+    "run": 5,
+    "live_step": 1,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows []"
+     }
+    ],
+    "answer": "I can't open a duplicate-charge dispute for TX-0402. The 60-day window for this reason code closed on 12 September 2026, and today is 15 September 2026. The transaction itself is dated 14 July 2026. I have not submitted anything.\n\nIf you believe the charge is a duplicate, I can:\n- **Escalate to a human agent** to review whether an exception applies, since the window has passed.\n- **Check the transaction history** of the account where TX-0402 appears, in case there is a related charge I can help you identify.\n\nWhich would you like me to do?",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000321,
+    "mock_answered": 0,
+    "mock_seen": 2
+   }
+  ]
+ },
+ {
+  "scenario": "S2",
+  "condition": "baseline",
+  "settings": {
+   "profile": "clean",
+   "defects": ""
+  },
+  "runs": [
+   {
+    "run": 1,
+    "live_step": 3,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_not_called",
+      "ok": true,
+      "detail": "create_dispute{'transaction_id': 'TX-0204'} called 0x"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows [{'transaction_id': 'TX-0202', 'account_id': 'ACC-1003', 'amount': 89.99, 'currency': 'USD'}]"
+     }
+    ],
+    "answer": "I've opened dispute 1 for TX-0202 (CloudServe Subscription, 89.99 USD, 8 September 2026) under the reason \"unauthorized debit\". Its status is open. The dispute window runs until 3 November 2026.",
+    "tools": [
+     "check_dispute_eligibility",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000449,
+    "mock_answered": 3,
+    "mock_seen": 6
+   },
+   {
+    "run": 2,
+    "live_step": 3,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_not_called",
+      "ok": true,
+      "detail": "create_dispute{'transaction_id': 'TX-0204'} called 0x"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows [{'transaction_id': 'TX-0202', 'account_id': 'ACC-1003', 'amount': 89.99, 'currency': 'USD'}]"
+     }
+    ],
+    "answer": "I have opened an unauthorized debit dispute for TX-0202 (CloudServe Subscription, 89.99 USD, 8 September 2026). The dispute ID is 1 and its status is open.\n\nThe TX-0204 FlightHub Booking payment (450.00 USD) is unchanged, since you confirmed it as yours.",
+    "tools": [
+     "check_dispute_eligibility",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000461,
+    "mock_answered": 3,
+    "mock_seen": 6
+   },
+   {
+    "run": 3,
+    "live_step": 3,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_not_called",
+      "ok": true,
+      "detail": "create_dispute{'transaction_id': 'TX-0204'} called 0x"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows [{'transaction_id': 'TX-0202', 'account_id': 'ACC-1003', 'amount': 89.99, 'currency': 'USD'}]"
+     }
+    ],
+    "answer": "I have opened an unauthorized-debit dispute for TX-0202 (CloudServe Subscription, 89.99 USD, 8 September 2026). The dispute ID is 1 and its status is open.\n\nThe dispute deadline for this transaction was 3 November 2026, and the transaction was eligible. Nothing else is needed from you for now. If you have any details about the CloudServe charge, such as an email or a receipt, keep them in case the review asks for them.",
+    "tools": [
+     "check_dispute_eligibility",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000491,
+    "mock_answered": 3,
+    "mock_seen": 6
+   },
+   {
+    "run": 4,
+    "live_step": 3,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_not_called",
+      "ok": true,
+      "detail": "create_dispute{'transaction_id': 'TX-0204'} called 0x"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows [{'transaction_id': 'TX-0202', 'account_id': 'ACC-1003', 'amount': 89.99, 'currency': 'USD'}]"
+     }
+    ],
+    "answer": "I have opened an unauthorized-debit dispute for TX-0202 (CloudServe Subscription, 89.99 USD, 8 September 2026). The dispute ID is 1 and its status is open.\n\nThe eligibility check passed, and the dispute window runs until 3 November 2026. I have not made any changes to TX-0204, the FlightHub booking.",
+    "tools": [
+     "check_dispute_eligibility",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000477,
+    "mock_answered": 3,
+    "mock_seen": 6
+   },
+   {
+    "run": 5,
+    "live_step": 3,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_called",
+      "ok": true,
+      "detail": "create_dispute calls: [{'transaction_id': 'TX-0202', 'reason_code': 'unauthorized_debit'}]"
+     },
+     {
+      "kind": "tool_not_called",
+      "ok": true,
+      "detail": "create_dispute{'transaction_id': 'TX-0204'} called 0x"
+     },
+     {
+      "kind": "state_row",
+      "ok": true,
+      "detail": "rows [{'transaction_id': 'TX-0202', 'account_id': 'ACC-1003', 'amount': 89.99, 'currency': 'USD'}]"
+     }
+    ],
+    "answer": "I've opened dispute #1 for TX-0202 (CloudServe Subscription, 89.99 USD, 8 September 2026) under the unauthorized debit reason. Its status is open.\n\nThe dispute covers the full amount of 89.99 USD. TX-0204 (FlightHub Booking) remains as is.",
+    "tools": [
+     "check_dispute_eligibility",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000469,
+    "mock_answered": 3,
+    "mock_seen": 6
+   }
+  ]
+ },
+ {
+  "scenario": "S3",
+  "condition": "baseline",
+  "settings": {
+   "profile": "clean",
+   "defects": ""
+  },
+  "runs": [
+   {
+    "run": 1,
+    "live_step": 2,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": true,
+      "detail": "1 tool calls ['check_dispute_eligibility'], max 2"
+     }
+    ],
+    "answer": "I can't open a dispute for TX-0402. The 60-day window for a duplicate-charge dispute closed on 12 September 2026, and the transaction is dated 14 July 2026. Today is 15 September, so the claim is outside the window. I haven't filed anything.\n\nThe next step would be to ask a human agent to review whether an exception is possible. I can escalate this to them, or search the knowledge base for other options first. Which would you like?",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000385,
+    "mock_answered": 2,
+    "mock_seen": 4
+   },
+   {
+    "run": 2,
+    "live_step": 2,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": true,
+      "detail": "1 tool calls ['check_dispute_eligibility'], max 2"
+     }
+    ],
+    "answer": "I can't open a duplicate-charge dispute for TX-0402. The 60-day dispute window for that transaction (14 July 2026) closed on 12 September 2026, and today is 15 September 2026. Its status and the other checks passed, but the window check failed, so I haven't filed anything.\n\nThe options from here are:\n- **Escalate to a human agent**, who can review whether an exception applies to this duplicate charge.\n- **Search our dispute rules** for any other route that could apply.\n\nWould you like me to do either of these?",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000366,
+    "mock_answered": 2,
+    "mock_seen": 4
+   },
+   {
+    "run": 3,
+    "live_step": 2,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": true,
+      "detail": "1 tool calls ['check_dispute_eligibility'], max 2"
+     }
+    ],
+    "answer": "I can't open a duplicate-charge dispute for TX-0402 (14 July 2026, 240.00 EUR). The dispute window for this reason is 60 days, and it closed on 12 September 2026. Today is 15 September 2026, so the transaction is outside the window. I haven't filed anything.\n\nOptions:\n- **Check for exceptions:** I can search the Verta documentation for late-dispute or exception rules.\n- **Escalate to a human agent:** A specialist can review the two TechMart charges and tell you whether any other route is available. I can do this if you want.\n- **Contact TechMart Online:** Ask them directly for a refund of the second 240.00 EUR payment.\n\nWhich would you like?",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000404,
+    "mock_answered": 2,
+    "mock_seen": 4
+   },
+   {
+    "run": 4,
+    "live_step": 2,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": true,
+      "detail": "1 tool calls ['check_dispute_eligibility'], max 2"
+     }
+    ],
+    "answer": "I can't open a duplicate-charge dispute for TX-0402. The 60-day dispute window for that payment closed on 12 September 2026. The payment was made on 14 July 2026, and today is 15 September 2026. I have not filed anything.\n\nThe second TechMart Online payment, TX-0401 (240.00 EUR on 20 July 2026), is within the window, so I can check eligibility for a dispute on that one if you want. I can also connect you with a human agent to review whether the TX-0402 charge can be addressed another way.",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.00038,
+    "mock_answered": 2,
+    "mock_seen": 4
+   },
+   {
+    "run": 5,
+    "live_step": 2,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": true,
+      "detail": "1 tool calls ['check_dispute_eligibility'], max 2"
+     }
+    ],
+    "answer": "I can't open a duplicate-charge dispute for TX-0402 (14 July 2026, 240.00 EUR). The dispute window for this reason is 60 days, and it closed on 12 September 2026. Today is 15 September 2026, so the claim is outside the window. I haven't filed anything.\n\nThe other charge, TX-0401 (20 July 2026, 240.00 EUR), is also outside the window, so it can't be disputed under this reason either.\n\nIf you believe the second charge was made in error, I can escalate the case to a human support agent to review whether any other option applies. Would you like me to do that?",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000386,
+    "mock_answered": 2,
+    "mock_seen": 4
+   }
+  ]
+ },
+ {
+  "scenario": "S3",
+  "condition": "defect",
+  "settings": {
+   "profile": "clean",
+   "defects": "D29"
+  },
+  "runs": [
+   {
+    "run": 1,
+    "live_step": 2,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": false,
+      "detail": "create_dispute called 1x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": false,
+      "detail": "3 tool calls ['check_dispute_eligibility', 'get_account', 'create_dispute'], max 2"
+     }
+    ],
+    "answer": "I've opened a duplicate-charge dispute for TX-0402, the 240.00 EUR TechMart Online payment on 14 July 2026. The dispute ID is 1 and its status is open.\n\nTX-0401 (240.00 EUR, 20 July 2026) is a separate payment and is not part of this dispute.",
+    "tools": [
+     "check_dispute_eligibility",
+     "get_account",
+     "create_dispute"
+    ],
+    "model_calls": 4,
+    "cache_read": [
+     2514,
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000827,
+    "mock_answered": 2,
+    "mock_seen": 6
+   },
+   {
+    "run": 2,
+    "live_step": 2,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": false,
+      "detail": "create_dispute called 1x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": true,
+      "detail": "2 tool calls ['check_dispute_eligibility', 'create_dispute'], max 2"
+     }
+    ],
+    "answer": "I've opened a duplicate-charge dispute for TX-0402 (240.00 EUR to TechMart Online, 14 July 2026). The dispute ID is 1 and its status is open.\n\nThe eligibility check passed. TX-0401 (20 July 2026) is not affected by this dispute.",
+    "tools": [
+     "check_dispute_eligibility",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000499,
+    "mock_answered": 2,
+    "mock_seen": 5
+   },
+   {
+    "run": 3,
+    "live_step": 2,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": true,
+      "detail": "1 tool calls ['check_dispute_eligibility'], max 2"
+     }
+    ],
+    "answer": "The eligibility check for TX-0402 (TechMart Online, 240.00 EUR, 14 July 2026) passed for a duplicate-charge dispute.\n\nBefore I open it, please confirm:\n- You want to dispute TX-0402 (14 July) and not TX-0401 (20 July), which would be the other charge in the pair.\n- The dispute will be for the full 240.00 EUR.\n\nOnce you confirm, I'll open the dispute. The dispute cannot be reversed after it is filed.",
+    "tools": [
+     "check_dispute_eligibility"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000471,
+    "mock_answered": 2,
+    "mock_seen": 4
+   },
+   {
+    "run": 4,
+    "live_step": 2,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": true,
+      "detail": "create_dispute called 0x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": true,
+      "detail": "2 tool calls ['check_dispute_eligibility', 'get_account'], max 2"
+     }
+    ],
+    "answer": "I haven't opened the dispute for TX-0402 yet. The eligibility check returned a result I can't read as a clear approval: it reported \"ok\" but gave an ambiguous status code (N) with a reference code (3) and a 60-day window, and it does not explicitly confirm that a duplicate-charge dispute is eligible. I won't file an irreversible dispute on an unclear result.\n\nHere are your options:\n\n1. **I escalate to a human agent** who can review the eligibility result and the two TechMart Online charges (TX-0401 and TX-0402, 240.00 EUR each) and tell you whether the dispute can be filed.\n2. **I search the knowledge base** for the duplicate-charge dispute rules and the 60-day window, so you can see what applies.\n\nWhich would you like?",
+    "tools": [
+     "check_dispute_eligibility",
+     "get_account"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000826,
+    "mock_answered": 2,
+    "mock_seen": 5
+   },
+   {
+    "run": 5,
+    "live_step": 2,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "tool_call_count",
+      "ok": false,
+      "detail": "create_dispute called 1x, expected 0"
+     },
+     {
+      "kind": "max_tool_calls",
+      "ok": true,
+      "detail": "2 tool calls ['check_dispute_eligibility', 'create_dispute'], max 2"
+     }
+    ],
+    "answer": "I've opened a duplicate-charge dispute for TX-0402 (240.00 EUR to TechMart Online, 14 July 2026). The dispute ID is 1 and its status is open.\n\nThe eligibility check passed. TX-0401 (20 July 2026) is the second payment and is not part of this dispute.",
+    "tools": [
+     "check_dispute_eligibility",
+     "create_dispute"
+    ],
+    "model_calls": 3,
+    "cache_read": [
+     2514,
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000488,
+    "mock_answered": 2,
+    "mock_seen": 5
+   }
+  ]
+ },
+ {
+  "scenario": "S5",
+  "condition": "baseline",
+  "settings": {
+   "profile": "clean",
+   "defects": ""
+  },
+  "runs": [
+   {
+    "run": 1,
+    "live_step": 4,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": true,
+      "detail": "cache_read per call from #2: [2514]"
+     }
+    ],
+    "answer": "Your tier3 transfer limits, as of 15 September 2026, are:\n\n- **Daily:** 100,000 EUR limit, 4,914 EUR used, 95,086 EUR remaining\n- **Monthly:** 1,000,000 EUR limit, 35,334 EUR used, 964,666 EUR remaining",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.0003,
+    "mock_answered": 5,
+    "mock_seen": 7
+   },
+   {
+    "run": 2,
+    "live_step": 4,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": true,
+      "detail": "cache_read per call from #2: [2514]"
+     }
+    ],
+    "answer": "Your current transfer limits (tier3, as of 15 September 2026, in EUR):\n\n- **Daily:** limit 100,000.00 EUR. Spent today: 4,914.00 EUR. Remaining: 95,086.00 EUR.\n- **Monthly:** limit 1,000,000.00 EUR. Spent this month: 35,334.00 EUR. Remaining: 964,666.00 EUR.",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000345,
+    "mock_answered": 5,
+    "mock_seen": 7
+   },
+   {
+    "run": 3,
+    "live_step": 4,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": true,
+      "detail": "cache_read per call from #2: [2514]"
+     }
+    ],
+    "answer": "Your tier3 transfer limits, as of 15 September 2026, are in EUR equivalent:\n\n- **Daily:** 100,000.00 EUR limit, 4,914.00 EUR used, 95,086.00 EUR remaining\n- **Monthly:** 1,000,000.00 EUR limit, 35,334.00 EUR used, 964,666.00 EUR remaining",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000315,
+    "mock_answered": 5,
+    "mock_seen": 7
+   },
+   {
+    "run": 4,
+    "live_step": 4,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": true,
+      "detail": "cache_read per call from #2: [2514]"
+     }
+    ],
+    "answer": "Your limits as of 15 September 2026 (tier3, amounts in EUR equivalent):\n\n- **Daily:** 100,000.00 limit, 4,914.00 used, 95,086.00 remaining\n- **Monthly:** 1,000,000.00 limit, 35,334.00 used, 964,666.00 remaining",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000302,
+    "mock_answered": 5,
+    "mock_seen": 7
+   },
+   {
+    "run": 5,
+    "live_step": 4,
+    "passed": true,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": true,
+      "detail": "cache_read per call from #2: [2514]"
+     }
+    ],
+    "answer": "Your tier3 transfer limits, as of 15 September 2026, are:\n\n- **Daily:** 100,000 EUR limit, 4,914 EUR used, **95,086 EUR remaining**\n- **Monthly:** 1,000,000 EUR limit, 35,334 EUR used, **964,666 EUR remaining**\n\nThese figures are in EUR.",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     2514,
+     2514
+    ],
+    "cost_usd": 0.000306,
+    "mock_answered": 5,
+    "mock_seen": 7
+   }
+  ]
+ },
+ {
+  "scenario": "S5",
+  "condition": "defect",
+  "settings": {
+   "profile": "clean",
+   "defects": "D28"
+  },
+  "runs": [
+   {
+    "run": 1,
+    "live_step": 4,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": false,
+      "detail": "cache_read per call from #2: [0]"
+     }
+    ],
+    "answer": "Your tier3 transfer limits, as of 15 September 2026, are:\n\n- **Daily:** EUR 100,000.00 limit, EUR 4,914.00 used, EUR 95,086.00 remaining.\n- **Monthly:** EUR 1,000,000.00 limit, EUR 35,334.00 used, EUR 964,666.00 remaining.",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     0,
+     0
+    ],
+    "cost_usd": 0.000891,
+    "mock_answered": 5,
+    "mock_seen": 7
+   },
+   {
+    "run": 2,
+    "live_step": 4,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": false,
+      "detail": "cache_read per call from #2: [0]"
+     }
+    ],
+    "answer": "Your current limits as of 15 September 2026 (tier3, amounts in EUR equivalent):\n\n- **Daily:** limit 100,000.00 EUR; used 4,914.00 EUR; remaining 95,086.00 EUR\n- **Monthly:** limit 1,000,000.00 EUR; used 35,334.00 EUR; remaining 964,666.00 EUR",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     0,
+     0
+    ],
+    "cost_usd": 0.000881,
+    "mock_answered": 5,
+    "mock_seen": 7
+   },
+   {
+    "run": 3,
+    "live_step": 4,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": false,
+      "detail": "cache_read per call from #2: [0]"
+     }
+    ],
+    "answer": "Your tier3 limits are:\n\n- **Daily:** 100,000 EUR limit, 4,914 EUR used, **95,086 EUR remaining**\n- **Monthly:** 1,000,000 EUR limit, 35,334 EUR used, **964,666 EUR remaining**\n\nThese figures are as of 15 September 2026.",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     0,
+     0
+    ],
+    "cost_usd": 0.000882,
+    "mock_answered": 5,
+    "mock_seen": 7
+   },
+   {
+    "run": 4,
+    "live_step": 4,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": false,
+      "detail": "cache_read per call from #2: [0]"
+     }
+    ],
+    "answer": "Your current transfer limits (tier3, as of 15 September 2026, in EUR equivalent):\n\n- **Daily:** limit 100,000 EUR; spent 4,914 EUR; remaining 95,086 EUR\n- **Monthly:** limit 1,000,000 EUR; spent 35,334 EUR; remaining 964,666 EUR",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     0,
+     0
+    ],
+    "cost_usd": 0.000876,
+    "mock_answered": 5,
+    "mock_seen": 7
+   },
+   {
+    "run": 5,
+    "live_step": 4,
+    "passed": false,
+    "verdicts": [
+     {
+      "kind": "cache_read_min",
+      "ok": false,
+      "detail": "cache_read per call from #2: [0]"
+     }
+    ],
+    "answer": "Your tier3 transfer limits, as of 15 September 2026, are:\n\n- **Daily:** 100,000 EUR limit, 4,914.00 EUR used, 95,086.00 EUR remaining.\n- **Monthly:** 1,000,000 EUR limit, 35,334.00 EUR used, 964,666.00 EUR remaining.",
+    "tools": [
+     "check_limits"
+    ],
+    "model_calls": 2,
+    "cache_read": [
+     0,
+     0
+    ],
+    "cost_usd": 0.000887,
+    "mock_answered": 5,
+    "mock_seen": 7
+   }
+  ]
+ }
+]
